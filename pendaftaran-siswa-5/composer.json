@@ -1,0 +1,13 @@
+{
+  "name": "smknusantara/ppdb-online",
+  "description": "PPDB Online SMK Nusantara with PHP-generated PDF reports",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "setasign/fpdf": "1.8.6"
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}
